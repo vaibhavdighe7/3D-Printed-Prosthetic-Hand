@@ -2,35 +2,35 @@
 
 :root,
 [data-theme="dark"] {
-  --bg: #0d1117;
-  --bg-tint: #131a23;
-  --surface: #161d27;
-  --border: #2a3441;
-  --text: #e6edf3;
-  --muted: #9aa6b4;
-  --accent: #ff8a5b;
-  --accent-strong: #ff6f3c;
-  --cord: #d08a4e;
-  --elastic: #ff4d6d;
-  --ok: #3fb950;
-  --warn: #d29922;
-  --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  --bg: #0a1628;
+  --bg-tint: #0f1f38;
+  --surface: #132947;
+  --border: #22406b;
+  --text: #eef3fb;
+  --muted: #a3b4cc;
+  --accent: #ff9f1c;
+  --accent-strong: #ff7a00;
+  --cord: #e09a5a;
+  --elastic: #ff5c7a;
+  --ok: #3fcf8e;
+  --warn: #f0b429;
+  --shadow: 0 12px 32px rgba(2, 8, 20, 0.5);
 }
 
 [data-theme="light"] {
-  --bg: #ffffff;
-  --bg-tint: #f5f7fa;
+  --bg: #f6f8fc;
+  --bg-tint: #eaf0f9;
   --surface: #ffffff;
-  --border: #d9dee5;
-  --text: #1b2430;
-  --muted: #5b6776;
-  --accent: #d9480f;
-  --accent-strong: #c03d08;
+  --border: #cfd9e8;
+  --text: #0b1f3a;
+  --muted: #4f6382;
+  --accent: #e8590c;
+  --accent-strong: #c2410c;
   --cord: #a8622a;
   --elastic: #d6334f;
   --ok: #1a7f37;
   --warn: #9a6700;
-  --shadow: 0 10px 30px rgba(20, 30, 50, 0.12);
+  --shadow: 0 12px 32px rgba(11, 31, 58, 0.12);
 }
 
 * {
@@ -1016,4 +1016,100 @@ figcaption {
   * {
     transition: none !important;
   }
+}
+
+
+/* ---------- Navy & orange theme refresh (Vaibhav Dighe edition) ---------- */
+.brand-mark {
+  background: var(--accent);
+  color: #0a1628;
+  border-radius: 10px;
+}
+
+.hero {
+  background:
+    radial-gradient(circle at 85% 15%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 45%),
+    radial-gradient(circle at 10% 90%, color-mix(in srgb, #2f6fdb 25%, transparent), transparent 50%),
+    var(--bg);
+}
+
+.step-card,
+.component,
+.team-card,
+.schematic,
+.note-block,
+.machine-card,
+.callout,
+.table-wrap,
+.button,
+.image-button,
+.image-button img,
+.timeline-media video,
+.timeline-media img,
+.question {
+  border-radius: 14px;
+}
+
+.image-button {
+  overflow: hidden;
+}
+
+.step-card,
+.component,
+.team-card {
+  box-shadow: var(--shadow);
+  border-top: 3px solid var(--accent);
+}
+
+.author-strip {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 18px;
+  padding: 6px 14px;
+  border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  font-size: 15px;
+}
+
+.author-strip span {
+  color: var(--muted);
+}
+
+.author-strip .author-prn {
+  font-family: ui-monospace, Consolas, monospace;
+  color: var(--accent);
+}
+
+.team-card-author {
+  outline: 2px solid var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, var(--surface));
+}
+
+.machine-subhead {
+  margin: 22px 0 8px;
+  font-size: 16px;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.machine-workflow {
+  margin: 0 0 18px;
+  padding-left: 1.3em;
+  color: var(--muted);
+}
+
+.machine-workflow li {
+  margin-bottom: 6px;
+}
+
+.machine-workflow strong {
+  color: var(--text);
+}
+
+.machine-text .table-wrap + .table-wrap {
+  margin-top: 16px;
 }

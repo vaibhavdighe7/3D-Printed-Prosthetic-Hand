@@ -15,9 +15,37 @@ Every printed part of the hand (palm, fingers, thumb, gauntlet, pins, tensioner)
 | Max bed temperature | 120 °C |
 | Heated chamber | up to 65 °C |
 | Max toolhead speed | 1000 mm/s |
+| Nozzle | Hardened steel; 0.2 / 0.4 / 0.6 / 0.8 mm |
+| Max acceleration | 20,000 mm/s² |
+| Max hotend flow | 40 mm³/s |
+| Build plate | Flexible steel, textured / smooth PEI |
+| Cameras | Live view, nozzle and toolhead (1920 × 1080) |
+| Screen | 5-inch touchscreen, 720 × 1280 |
+| Power | 100–120 VAC (max 1320 W) / 200–240 VAC (max 2200 W) |
+| Size and weight | 492 × 514 × 626 mm, 31 kg |
 | Materials | PLA, PETG, TPU, ABS, ASA, PC, PA and more |
 
 Source: https://bambulab.com/en/h2d/tech-specs
+
+### AMS 2 Pro filament unit (on top of the H2D)
+
+| Specification (manufacturer) | Value |
+|---|---|
+| Filament slots | 4 |
+| Filament diameter | 1.75 mm |
+| Spool size | 197–202 mm diameter, 50–68 mm wide |
+| Filament drying | Built-in, up to 65 °C |
+| Size and weight | 372 × 280 × 226 mm, 2.5 kg |
+
+Source: https://wiki.bambulab.com/en/ams-2-pro/manual/intro-and-connection-guide
+
+### How we used it
+
+1. **CAD** — parts modelled and assembled in SOLIDWORKS.
+2. **Slice** — parts oriented in Bambu Studio, supports added under overhangs, job sliced.
+3. **Print** — job sent to the H2D, filament fed from the AMS 2 Pro.
+4. **Finish** — parts removed from the PEI plate, supports removed, pin holes cleaned.
+
 
 ## CO2 laser cutter — SIL (silasers.com) (not used in this project)
 
@@ -45,3 +73,5 @@ Group 25 — 3D-Printed Prosthetic Hand, Sanjivani University
 | 4 | Pranav Dhus | 2126UMEM1075 |
 
 Project guide: *to be added*
+
+*Documentation prepared by Vaibhav Dighe (PRN 2126UMEM1061).*

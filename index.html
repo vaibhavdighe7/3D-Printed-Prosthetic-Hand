@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0d1117">
+  <meta name="theme-color" content="#0a1628">
+  <meta name="author" content="Vaibhav Dighe (PRN 2126UMEM1061)">
   <meta name="description" content="Sanjivani University student project: a body-powered, cord-driven 3D-printed prosthetic hand prototype. Printed, assembled and first grasp demonstrated; measured testing next.">
   <title>3D-Printed Prosthetic Hand | Engineering Journal</title>
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
@@ -11,12 +12,12 @@
   <meta property="og:site_name" content="3D-Printed Prosthetic Hand">
   <meta property="og:title" content="3D-Printed Prosthetic Hand — Body-Powered, Cord-Driven Prototype">
   <meta property="og:description" content="Sanjivani University student project: a body-powered, cord-driven 3D-printed prosthetic hand prototype. Printed, assembled and first grasp demonstrated; measured testing next.">
-  <meta property="og:url" content="https://krushnabothe0702-dot.github.io/3D-Printed-Prosthetic-Hand/">
-  <meta property="og:image" content="https://krushnabothe0702-dot.github.io/3D-Printed-Prosthetic-Hand/assets/og-image.jpg">
+  <meta property="og:url" content="https://vaibhavdighe7.github.io/3D-Printed-Prosthetic-Hand/">
+  <meta property="og:image" content="https://vaibhavdighe7.github.io/3D-Printed-Prosthetic-Hand/assets/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://krushnabothe0702-dot.github.io/3D-Printed-Prosthetic-Hand/assets/og-image.jpg">
+  <meta name="twitter:image" content="https://vaibhavdighe7.github.io/3D-Printed-Prosthetic-Hand/assets/og-image.jpg">
   <script>
     try {
       var t = localStorage.getItem("hand-theme");
@@ -35,7 +36,7 @@
   <header class="site-header">
     <a class="brand" href="#top" aria-label="Back to top">
       <span class="brand-mark" aria-hidden="true">PH</span>
-      <span class="brand-type"><strong>Prosthetic Hand</strong><small>Student prototype</small></span>
+      <span class="brand-type"><strong>Prosthetic Hand</strong><small>by Vaibhav Dighe · PRN 2126UMEM1061</small></span>
     </a>
     <nav class="main-nav" id="main-nav" aria-label="Main navigation">
       <a href="#problem">Why</a>
@@ -60,6 +61,7 @@
       <div class="shell hero-grid">
         <div class="hero-copy">
           <p class="eyebrow">Student project · Sanjivani University</p>
+          <p class="author-strip"><span>Prepared by</span> <strong>Vaibhav Dighe</strong> <span class="author-prn">PRN 2126UMEM1061</span></p>
           <h1 id="hero-title">3D-Printed Prosthetic Hand <span class="h1-sub">— a body-powered, cord-driven prototype</span></h1>
           <p class="hero-lede">A student prototype of a low-cost mechanical hand. Bending the wrist pulls cords (artificial tendons) that curl the fingers; elastic on the back of each finger opens them again. No motors, no batteries. All parts have been sliced, 3D-printed and assembled, and the hand has picked up a roll of tape in a first tabletop test. Measured testing is next, so no grip-strength results are claimed yet.</p>
           <div class="hero-actions">
@@ -70,8 +72,8 @@
           <p class="hero-team"><span class="hero-team-label">Project guide</span> <span data-guide-name>To be added</span></p>
         </div>
         <figure class="hero-figure">
-          <button class="image-button" type="button" data-gallery-src="media/photos/hand-assembled-top.jpg" data-caption="The assembled hand: printed palm, fingers, thumb and gauntlet, with cords and red return elastics fitted." aria-label="Enlarge photo of the assembled hand">
-            <img src="media/photos/hand-assembled-top.jpg" width="1600" height="900" alt="The assembled white 3D-printed prosthetic hand on a wooden table, with copper-coloured tendon cords running from the fingers to the gauntlet and red elastic on the backs of the fingers">
+          <button class="image-button" type="button" data-gallery-src="media/photos/hand-assembled-flat.jpg" data-caption="The finished hand laid flat: gauntlet, palm, four fingers and thumb, with the tendon cords tied off on the gauntlet and red return elastics on every finger." aria-label="Enlarge photo of the assembled hand">
+            <img src="media/photos/hand-assembled-flat.jpg" width="1600" height="900" alt="The assembled white 3D-printed prosthetic hand lying flat on a wooden table, gauntlet on the left, copper-coloured cords tied around the gauntlet and red elastic inserts on the four fingers and thumb">
           </button>
           <figcaption><span class="label-chip">Photograph</span> The assembled prototype.</figcaption>
         </figure>
@@ -209,7 +211,20 @@
           </li>
           <li class="timeline-step">
             <div class="timeline-text">
-              <p class="step-tag">Step 03 · Printing</p>
+              <p class="step-tag">Step 03 · Print preparation</p>
+              <h3>Checking the parts in Bambu Studio</h3>
+              <p>Before sending the job to the printer, the parts were checked on the desktop PC in Bambu Studio: each part's orientation on the plate, where supports are needed under overhangs, and that everything fits on the H2D build plate.</p>
+            </div>
+            <figure class="timeline-media">
+              <video controls preload="metadata" playsinline poster="media/videos/cad-model-review-poster.jpg" width="478" height="850">
+                <source src="media/videos/cad-model-review.mp4" type="video/mp4">
+              </video>
+              <figcaption><span class="label-chip">Video</span> Checking the hand parts in Bambu Studio before printing.</figcaption>
+            </figure>
+          </li>
+          <li class="timeline-step">
+            <div class="timeline-text">
+              <p class="step-tag">Step 04 · Printing</p>
               <h3>3D printing the parts</h3>
               <p>The parts were printed in white filament on a <strong>Bambu Lab H2D</strong> enclosed FDM 3D printer, with support material under the overhanging parts (see <a class="text-link" href="#machines">Machines</a>).</p>
             </div>
@@ -222,7 +237,7 @@
           </li>
           <li class="timeline-step">
             <div class="timeline-text">
-              <p class="step-tag">Step 04 · Assembly</p>
+              <p class="step-tag">Step 05 · Assembly</p>
               <h3>Joints and tendon routing</h3>
               <p>After removing supports, the finger segments were pinned together and the tendon cords were threaded through each finger and the palm.</p>
             </div>
@@ -235,7 +250,7 @@
           </li>
           <li class="timeline-step">
             <div class="timeline-text">
-              <p class="step-tag">Step 05 · Tensioning</p>
+              <p class="step-tag">Step 06 · Tensioning</p>
               <h3>Tying off and tensioning at the gauntlet</h3>
               <p>The cords were brought out at the gauntlet and tied off. Each finger needs its own tension so that all fingers close together when the wrist bends.</p>
             </div>
@@ -248,7 +263,7 @@
           </li>
           <li class="timeline-step">
             <div class="timeline-text">
-              <p class="step-tag">Step 06 · Assembled</p>
+              <p class="step-tag">Step 07 · Assembled</p>
               <h3>Complete prototype</h3>
               <p>Palm, four fingers, thumb and gauntlet are assembled, with tendons on the palm side and red elastic returns on the back of the fingers.</p>
             </div>
@@ -261,7 +276,7 @@
           </li>
           <li class="timeline-step">
             <div class="timeline-text">
-              <p class="step-tag">Step 07 · Joint check</p>
+              <p class="step-tag">Step 08 · Joint check</p>
               <h3>Checking the finger joints</h3>
               <p>Before testing a grasp, each finger was flexed by hand to check that the joints swing freely and the cords and return elastics move without catching.</p>
             </div>
@@ -274,7 +289,7 @@
           </li>
           <li class="timeline-step">
             <div class="timeline-text">
-              <p class="step-tag">Step 08 · First grasp test</p>
+              <p class="step-tag">Step 09 · First grasp test</p>
               <h3>Picking up a roll of tape</h3>
               <p>A first tabletop test: the hand, operated by hand on the bench (not worn), closed its fingers around a roll of tape, picked it up and held it. This shows the cord mechanism can grip a light object. Grip force, wrist angle and repeatability have not been measured yet.</p>
             </div>
@@ -283,6 +298,19 @@
                 <source src="media/videos/grasp-test.mp4" type="video/mp4">
               </video>
               <figcaption><span class="label-chip">Video</span> The hand picking up a roll of tape.</figcaption>
+            </figure>
+          </li>
+        <li class="timeline-step">
+            <div class="timeline-text">
+              <p class="step-tag">Step 10 · Documentation</p>
+              <h3>Recording the build</h3>
+              <p>The photos, videos, measurements and CAD files from each stage were collected and written up on the laptop to make this project journal, so that the build can be repeated and improved.</p>
+            </div>
+            <figure class="timeline-media">
+              <button class="image-button" type="button" data-gallery-src="media/photos/documentation-on-laptop.jpg" data-caption="Writing up the project documentation on the laptop." aria-label="Enlarge photo of the documentation work">
+                <img src="media/photos/documentation-on-laptop.jpg" width="900" height="1600" loading="lazy" alt="A student in a dark blazer typing on a Dell laptop at a wooden desk">
+              </button>
+              <figcaption><span class="label-chip">Photograph</span> Writing up the documentation.</figcaption>
             </figure>
           </li>
         </ol>
@@ -379,7 +407,7 @@
           <div>
             <div class="note-block">
               <h3>Download the CAD</h3>
-              <p><a class="text-link" href="https://github.com/krushnabothe0702-dot/3D-Printed-Prosthetic-Hand/tree/main/cad">SOLIDWORKS assembly + 16 part files</a> · <a class="text-link" href="cad/group-25-hand-assembly.step" download>STEP file (any CAD program)</a> · <a class="text-link" href="https://github.com/krushnabothe0702-dot/3D-Printed-Prosthetic-Hand/blob/main/cad/README.md">Full parts list with sizes</a></p>
+              <p><a class="text-link" href="https://github.com/vaibhavdighe7/3D-Printed-Prosthetic-Hand/tree/main/cad">SOLIDWORKS assembly + 16 part files</a> · <a class="text-link" href="cad/group-25-hand-assembly.step" download>STEP file (any CAD program)</a> · <a class="text-link" href="https://github.com/vaibhavdighe7/3D-Printed-Prosthetic-Hand/blob/main/cad/README.md">Full parts list with sizes</a></p>
             </div>
             <div class="note-block">
               <h3>Design source</h3>
@@ -407,24 +435,51 @@
           </figure>
           <div class="machine-text">
             <p class="machine-status"><span class="badge badge-done">Used</span> 3D printing</p>
-            <h3>Bambu Lab H2D</h3>
-            <p>An enclosed, dual-nozzle FDM 3D printer with active chamber heating. All printed parts of the hand — palm, fingers, thumb, gauntlet, pins and tensioner — were sliced in Bambu Studio and printed on it in white filament, with supports under overhangs. An AMS filament unit sits on top and feeds the printer automatically.</p>
+            <h3>Bambu Lab H2D with AMS 2 Pro</h3>
+            <p>An enclosed, dual-nozzle FDM (fused deposition modelling) 3D printer with active chamber heating. It melts plastic filament in a hot nozzle and lays it down layer by layer to build each part. All printed parts of the hand (palm, fingers, thumb, gauntlet, pins and tensioner) were sliced in Bambu Studio and printed on it in white filament, with supports under overhangs. The <strong>AMS 2 Pro</strong> unit on top holds four spools, keeps the filament dry and feeds it to the printer automatically.</p>
+            <h4 class="machine-subhead">How we used it</h4>
+            <ol class="machine-workflow">
+              <li><strong>CAD:</strong> parts modelled and assembled in SOLIDWORKS.</li>
+              <li><strong>Slice:</strong> parts imported into Bambu Studio, oriented on the plate, supports added under overhangs and the job sliced into layers.</li>
+              <li><strong>Print:</strong> job sent to the H2D; filament fed from the AMS 2 Pro; progress watched through the built-in camera.</li>
+              <li><strong>Finish:</strong> parts removed from the flexible PEI plate, supports broken away and pin holes cleaned before assembly.</li>
+            </ol>
             <div class="table-wrap" tabindex="0" role="region" aria-label="Bambu Lab H2D specifications">
               <table class="spec-table">
-                <caption>Manufacturer specifications</caption>
+                <caption>Bambu Lab H2D: manufacturer specifications</caption>
                 <tbody>
-                  <tr><th scope="row">Process</th><td>FDM, 2 nozzles</td></tr>
+                  <tr><th scope="row">Process</th><td>FDM, 2 nozzles (dual hotend)</td></tr>
                   <tr><th scope="row">Build volume (single nozzle)</th><td>325 × 320 × 325 mm</td></tr>
                   <tr><th scope="row">Build volume (both nozzles)</th><td>300 × 320 × 320 mm</td></tr>
+                  <tr><th scope="row">Nozzle</th><td>Hardened steel; 0.2 / 0.4 / 0.6 / 0.8 mm available</td></tr>
                   <tr><th scope="row">Max nozzle temperature</th><td>350 °C</td></tr>
                   <tr><th scope="row">Max bed temperature</th><td>120 °C</td></tr>
-                  <tr><th scope="row">Heated chamber</th><td>up to 65 °C</td></tr>
+                  <tr><th scope="row">Heated chamber</th><td>Active, up to 65 °C</td></tr>
                   <tr><th scope="row">Max toolhead speed</th><td>1000 mm/s</td></tr>
+                  <tr><th scope="row">Max acceleration</th><td>20,000 mm/s²</td></tr>
+                  <tr><th scope="row">Max hotend flow</th><td>40 mm³/s</td></tr>
+                  <tr><th scope="row">Build plate</th><td>Flexible steel with textured / smooth PEI</td></tr>
+                  <tr><th scope="row">Cameras</th><td>Live view, nozzle and toolhead cameras (1920 × 1080)</td></tr>
+                  <tr><th scope="row">Screen</th><td>5-inch touchscreen, 720 × 1280</td></tr>
+                  <tr><th scope="row">Power</th><td>100–120 VAC (max 1320 W) / 200–240 VAC (max 2200 W)</td></tr>
+                  <tr><th scope="row">Size and weight</th><td>492 × 514 × 626 mm, 31 kg</td></tr>
                   <tr><th scope="row">Materials</th><td>PLA, PETG, TPU, ABS, ASA, PC, PA and more</td></tr>
                 </tbody>
               </table>
             </div>
-            <p class="figure-caption">Source: <a class="text-link" href="https://bambulab.com/en/h2d/tech-specs" target="_blank" rel="noopener">Bambu Lab H2D technical specifications</a>.</p>
+            <div class="table-wrap" tabindex="0" role="region" aria-label="AMS 2 Pro specifications">
+              <table class="spec-table">
+                <caption>AMS 2 Pro filament unit: manufacturer specifications</caption>
+                <tbody>
+                  <tr><th scope="row">Filament slots</th><td>4</td></tr>
+                  <tr><th scope="row">Filament diameter</th><td>1.75 mm</td></tr>
+                  <tr><th scope="row">Spool size</th><td>197–202 mm diameter, 50–68 mm wide</td></tr>
+                  <tr><th scope="row">Filament drying</th><td>Built-in, up to 65 °C</td></tr>
+                  <tr><th scope="row">Size and weight</th><td>372 × 280 × 226 mm, 2.5 kg</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="figure-caption">Sources: <a class="text-link" href="https://bambulab.com/en/h2d/tech-specs" target="_blank" rel="noopener">Bambu Lab H2D technical specifications</a> · <a class="text-link" href="https://wiki.bambulab.com/en/ams-2-pro/manual/intro-and-connection-guide" target="_blank" rel="noopener">Bambu Lab AMS 2 Pro guide</a>. The exact print settings used (layer height, infill, print time) will be added with the STL files.</p>
           </div>
         </div>
 
@@ -443,6 +498,15 @@
               <li><strong>Where it could help in a later version:</strong> leather or fabric straps and padding for the gauntlet, an acrylic or MDF display and test stand, and engraved part labels.</li>
               <li><strong>Safety:</strong> never laser cut PVC or vinyl — they release toxic chlorine gas. Always run the fume extraction and never leave the machine running unattended.</li>
             </ul>
+            <h4 class="machine-subhead">How a CO2 laser cutter works</h4>
+            <ol class="machine-workflow">
+              <li><strong>Laser tube:</strong> a sealed glass tube filled with CO2 gas produces an invisible infrared beam (10.6 µm wavelength), cooled by a water chiller.</li>
+              <li><strong>Mirrors:</strong> a set of mirrors (usually three) carries the beam from the tube along the gantry to the laser head.</li>
+              <li><strong>Focus lens:</strong> a lens in the head focuses the beam to a small spot on the sheet surface, which vaporises the material along the cut line.</li>
+              <li><strong>Gantry and drag chain:</strong> stepper motors move the head in X and Y; the drag chain guides the air hose and cables (visible in the photo).</li>
+              <li><strong>Air assist:</strong> compressed air blown through the nozzle clears smoke, cools the cut and reduces flare-ups.</li>
+              <li><strong>Honeycomb bed and exhaust:</strong> the honeycomb supports the sheet with little back-reflection; an exhaust fan pulls fumes out of the machine.</li>
+            </ol>
             <p class="figure-caption">Manufacturer: <a class="text-link" href="https://silasers.com/" target="_blank" rel="noopener">silasers.com</a>. The exact model, bed size and laser power of the makerspace machine are not recorded here.</p>
           </div>
         </div>
@@ -457,6 +521,12 @@
           <h2 id="gallery-title">Gallery</h2>
         </header>
         <div class="gallery-grid">
+          <button class="image-button" type="button" data-gallery-src="media/photos/hand-assembled-flat.jpg" data-caption="The finished hand laid flat, with cords tied off on the gauntlet.">
+            <img src="media/photos/hand-assembled-flat.jpg" width="1600" height="900" loading="lazy" alt="Assembled prosthetic hand lying flat">
+          </button>
+          <button class="image-button tall" type="button" data-gallery-src="media/photos/documentation-on-laptop.jpg" data-caption="Writing up the project documentation on the laptop.">
+            <img src="media/photos/documentation-on-laptop.jpg" width="900" height="1600" loading="lazy" alt="Working on the documentation on a laptop">
+          </button>
           <button class="image-button" type="button" data-gallery-src="media/photos/hand-assembled-top.jpg" data-caption="The assembled hand: printed palm, fingers, thumb and gauntlet, with cords and red return elastics fitted.">
             <img src="media/photos/hand-assembled-top.jpg" width="1600" height="900" loading="lazy" alt="Assembled prosthetic hand, top view">
           </button>
@@ -496,6 +566,7 @@
           <li class="next"><span class="badge badge-next">Next</span> More grasp tests with light everyday objects (cup, ball, bottle), with results recorded</li>
           <li class="next"><span class="badge badge-next">Next</span> Measure the as-built dimensions and compare with the design values</li>
           <li class="done"><span class="badge badge-done">Done</span> SOLIDWORKS assembly, part files and STEP export added to this repository</li>
+          <li class="done"><span class="badge badge-done">Done</span> Project journal written up, with photos and videos of every stage</li>
           <li class="next"><span class="badge badge-next">Next</span> Add STL files and print settings</li>
           <li class="later"><span class="badge badge-later">Later</span> Add grip pads, improve the gauntlet straps and padding</li>
         </ul>
@@ -514,7 +585,7 @@
           <h2 id="team-title">Team</h2>
         </header>
         <div class="team-grid">
-          <article class="team-card"><p class="team-role">Team member</p><p class="team-name">Vaibhav Sampat Dighe</p><p class="team-prn">PRN 2126UMEM1061</p></article>
+          <article class="team-card team-card-author"><p class="team-role">Team member · Prepared this journal</p><p class="team-name">Vaibhav Sampat Dighe</p><p class="team-prn">PRN 2126UMEM1061</p></article>
           <article class="team-card"><p class="team-role">Team member</p><p class="team-name">Krushna Uday Bothe</p><p class="team-prn">PRN 2126UMEM1006</p></article>
           <article class="team-card"><p class="team-role">Team member</p><p class="team-name">Tanmay Vijay Matade</p><p class="team-prn">PRN 2126UMEM1074</p></article>
           <article class="team-card"><p class="team-role">Team member</p><p class="team-name">Pranav Dhus</p><p class="team-prn">PRN 2126UMEM1075</p></article>
@@ -529,8 +600,8 @@
 
   <footer class="site-footer">
     <div class="shell footer-inner">
-      <p><strong>3D-Printed Prosthetic Hand</strong> · Group 25 · Sanjivani University · Based on the e-NABLE Phoenix Hand (CC BY-NC-SA)</p>
-      <p><a class="text-link" href="https://github.com/krushnabothe0702-dot/3D-Printed-Prosthetic-Hand">View the source on GitHub ↗</a> · <a class="text-link" href="#top">Back to top ↑</a></p>
+      <p><strong>3D-Printed Prosthetic Hand</strong> · Prepared by <strong>Vaibhav Dighe</strong> (PRN 2126UMEM1061) · Group 25 · Sanjivani University · Based on the e-NABLE Phoenix Hand (CC BY-NC-SA)</p>
+      <p><a class="text-link" href="https://github.com/vaibhavdighe7/3D-Printed-Prosthetic-Hand">View the source on GitHub ↗</a> · <a class="text-link" href="#top">Back to top ↑</a></p>
     </div>
   </footer>
 
