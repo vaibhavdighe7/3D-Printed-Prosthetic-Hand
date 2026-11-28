@@ -1,7 +1,7 @@
 # 3D-Printed Prosthetic Hand — Body-Powered, Cord-Driven Prototype
 
-**Prepared by:** Vaibhav Dighe (PRN 2126UMEM1061)  
-**Group 25** · **Team:** Vaibhav Sampat Dighe (2126UMEM1061) · Krushna Uday Bothe (2126UMEM1006) · Tanmay Vijay Matade (2126UMEM1074) · Pranav Dhus (2126UMEM1075)  
+**Prepared by:** Vaibhav Sampat Dighe (PRN 2126UMEM1061)  
+**Student:** Vaibhav Sampat Dighe · PRN 2126UMEM1061 · Group 25  
 **Website:** https://vaibhavdighe7.github.io/3D-Printed-Prosthetic-Hand/
 
 A student engineering project at **Sanjivani University**: a low-cost mechanical hand made of 3D-printed parts, cord and elastic. Bending the wrist pulls cords (artificial tendons) that curl the fingers; elastic on the back of each finger opens them again. No motors or batteries.
@@ -31,9 +31,9 @@ A partial-hand limb difference with a working wrist. The remaining wrist movemen
 | 2 | Arranged and sliced all parts | [video](media/videos/slicing-parts.mp4) |
 | 3 | 3D-printed the parts on a Bambu Lab H2D (white filament, FDM, with supports) | [video](media/videos/printing-parts.mp4) |
 | 4 | Pinned the joints, routed the tendons | [photo](media/photos/assembly-routing-tendons.jpg) |
-| 5 | Tied off and tensioned the cords at the gauntlet | [photo](media/photos/assembly-tensioning-cords.jpg) |
+| 5 | Tied off and tensioned the cords at the gauntlet | [photo](media/photos/hand-assembled-top.jpg) |
 | 6 | Complete prototype | [photo](media/photos/hand-gauntlet-underside.jpg) |
-| 7 | Checked the finger joints and cord movement | [photo](media/photos/checking-finger-joints.jpg) |
+| 7 | Checked the finger joints and cord movement | [photo](media/photos/vaibhav-fitting-joint-pins.jpg) |
 | 8 | First grasp test: picked up a roll of tape (bench, not worn) | [video](media/videos/grasp-test.mp4) |
 
 ## CAD model (SOLIDWORKS)
@@ -96,14 +96,11 @@ cad/                  SOLIDWORKS assembly, 16 part files, STEP export, parts lis
 
 Educational, non-clinical prototype. Not load-tested, fitted, or reviewed by a prosthetist. Do not use it for heavy loads or wear it on a limb without review by a qualified clinician or engineer.
 
-## Team
+## Student
 
 | # | Name | PRN |
 |---|---|---|
 | 1 | Vaibhav Sampat Dighe | 2126UMEM1061 |
-| 2 | Krushna Uday Bothe | 2126UMEM1006 |
-| 3 | Tanmay Vijay Matade | 2126UMEM1074 |
-| 4 | Pranav Dhus | 2126UMEM1075 |
 
 - Project guide: *to be added*
 - Sanjivani University

@@ -61,17 +61,14 @@ A CO2 laser cutting and engraving machine made by Suresh Indu Lasers (SIL), Pune
 
 Manufacturer: https://silasers.com/ — the exact model, bed size and laser power of the makerspace machine are not recorded here.
 
-## Team
+## Student
 
 Group 25 — 3D-Printed Prosthetic Hand, Sanjivani University
 
 | # | Name | PRN |
 |---|---|---|
 | 1 | Vaibhav Sampat Dighe | 2126UMEM1061 |
-| 2 | Krushna Uday Bothe | 2126UMEM1006 |
-| 3 | Tanmay Vijay Matade | 2126UMEM1074 |
-| 4 | Pranav Dhus | 2126UMEM1075 |
 
 Project guide: *to be added*
 
-*Documentation prepared by Vaibhav Dighe (PRN 2126UMEM1061).*
+*Documentation prepared by Vaibhav Sampat Dighe (PRN 2126UMEM1061).*

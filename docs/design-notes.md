@@ -78,15 +78,12 @@ The hand is modelled as a SOLIDWORKS assembly: [`cad/group 25 hand assembly.SLDA
 
 Based on the e-NABLE Phoenix Hand (CC BY-NC-SA) — see [cad/README.md](../cad/README.md#design-source-and-license).
 
-## Team
+## Student
 
 Group 25 — 3D-Printed Prosthetic Hand, Sanjivani University
 
 | # | Name | PRN |
 |---|---|---|
 | 1 | Vaibhav Sampat Dighe | 2126UMEM1061 |
-| 2 | Krushna Uday Bothe | 2126UMEM1006 |
-| 3 | Tanmay Vijay Matade | 2126UMEM1074 |
-| 4 | Pranav Dhus | 2126UMEM1075 |
 
 Project guide: *to be added*
