@@ -28,6 +28,7 @@
   </script>
   <link rel="stylesheet" href="./assets/css/site.css">
   <script defer src="./assets/js/site.js"></script>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -370,6 +371,24 @@
         </div>
 
         <h3 class="subhead" id="cad">CAD model (SOLIDWORKS)</h3>
+        <figure class="model-3d" aria-labelledby="model-3d-caption">
+          <model-viewer
+            src="media/cad/hand-assembly.glb"
+            poster="media/cad/assembly-isometric.jpg"
+            alt="Interactive 3D model of the hand assembly: palm, four fingers, thumb, gauntlet, pins and tensioner"
+            camera-controls
+            auto-rotate
+            auto-rotate-delay="1500"
+            rotation-per-second="20deg"
+            interaction-prompt="auto"
+            touch-action="pan-y"
+            orientation="0deg 90deg 0deg"
+            camera-orbit="25deg 80deg 95%"
+            shadow-intensity="0.8"
+            exposure="1.05"
+            environment-image="neutral"></model-viewer>
+          <figcaption id="model-3d-caption"><span class="label-chip">3D model</span> Drag to rotate, scroll or pinch to zoom, right-drag to pan. Converted from the SOLIDWORKS assembly (all 29 components). Joint pins, wrist caps and the cord tensioner are shown in orange.</figcaption>
+        </figure>
         <div class="cad-grid">
           <button class="image-button" type="button" data-gallery-src="media/cad/assembly-isometric.jpg" data-caption="SOLIDWORKS assembly of the hand — isometric view." aria-label="Enlarge isometric CAD view">
             <img src="media/cad/assembly-isometric.jpg" width="1400" height="1000" loading="lazy" alt="SOLIDWORKS render of the hand assembly: palm, four fingers, thumb, wrist pins and gauntlet, isometric view">

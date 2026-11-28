@@ -2,6 +2,7 @@
 
 **Prepared by:** Vaibhav Sampat Dighe (PRN 2126UMEM1061)  
 **Student:** Vaibhav Sampat Dighe · PRN 2126UMEM1061 · Group 25  
+**Interactive 3D model:** open the website's Design section and drag to rotate (`media/cad/hand-assembly.glb`, converted from the SOLIDWORKS assembly).  
 **Website:** https://vaibhavdighe7.github.io/3D-Printed-Prosthetic-Hand/
 
 A student engineering project at **Sanjivani University**: a low-cost mechanical hand made of 3D-printed parts, cord and elastic. Bending the wrist pulls cords (artificial tendons) that curl the fingers; elastic on the back of each finger opens them again. No motors or batteries.

@@ -1113,3 +1113,18 @@ figcaption {
 .machine-text .table-wrap + .table-wrap {
   margin-top: 16px;
 }
+
+/* ---------- interactive 3D model ---------- */
+.model-3d {
+  margin: 0 0 24px;
+}
+
+.model-3d model-viewer {
+  width: 100%;
+  height: min(70vh, 560px);
+  background:
+    radial-gradient(circle at 50% 40%, color-mix(in srgb, var(--accent) 10%, var(--surface)), var(--bg-tint) 75%);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  --poster-color: transparent;
+}
